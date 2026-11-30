@@ -1,6 +1,9 @@
 # Raw datasets
 data/raw/
 
+# Generated datasets
+data/processed/
+
 # Jupyter Notebook
 .ipynb_checkpoints/
 
