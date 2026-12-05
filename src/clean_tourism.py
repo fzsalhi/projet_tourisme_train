@@ -15,6 +15,8 @@ def normalize_municipality(series):
         .str.normalize("NFKD")
         .str.replace(r"[\u0300-\u036f]", "", regex=True)
         .str.replace(r"[^A-Z0-9]+", " ", regex=True)
+        .str.replace(r"\bST\b", "SAINT", regex=True)
+        .str.replace(r"\bSTE\b", "SAINTE", regex=True)
         .str.strip()
     )
 
