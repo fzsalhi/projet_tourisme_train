@@ -34,3 +34,25 @@ Avec plus de 3 000 gares et un réseau ferroviaire dense, la SNCF souhaite rendr
 | **H2 – Fréquence ferroviaire** | Les destinations présentant une offre touristique importante bénéficient généralement d'une meilleure desserte ferroviaire. |
 | **H3 – Impact environnemental** | Le train permet de réduire les émissions de CO₂ par rapport à la voiture individuelle pour un même voyage. |
 | **H4 – Proximité touristique** | Les gares desservant des destinations touristiques disposent de points d'intérêt et d'activités touristiques accessibles à proximité, sans utiliser de voiture. |
+## Data Sources and Licenses
+
+| Dataset | Provider | License |
+|---|---|---|
+| [SNCF GTFS](https://data.sncf.com/explore/dataset/horaires-sncf/) | SNCF Voyageurs | ODbL 1.0 |
+| [Railway stations](https://data.sncf.com/explore/dataset/gares-de-voyageurs/) | SNCF Gares & Connexions | ODbL 1.0 |
+| [DATAtourisme](https://www.datatourisme.fr/) | DATAtourisme and local tourism data producers | Open Licence 2.0 |
+| [Postal codes](https://www.data.gouv.fr/datasets/base-officielle-des-codes-postaux) | La Poste | Open Licence 2.0 |
+
+Railway schedule coverage: November 26, 2026 – April 30, 2027.
+
+The original datasets have been cleaned, filtered and merged.
+The datasets used for deployment are available in the `deployment/` directory.
+
+- [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)
+- [DATAtourisme reuse conditions](https://www.datatourisme.fr/utiliser-les-donnees/)
+
+## Disclaimer
+
+Independent academic project developed as part of the Open Data University – Tourisme en train challenge.
+
+This application is not an official SNCF service. Results are based on scheduled railway services, not real-time traffic information.
