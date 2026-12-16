@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Tourisme en Train</title>
+
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <div class="brand">Tourisme en Train</div>
+        <span class="region">Nouvelle-Aquitaine</span>
+    </header>
+
+    <main class="dashboard">
+
+        <aside class="sidebar">
+
+            <span class="badge">H1 — Train Accessibility</span>
+
+            <h1>Explore by train</h1>
+
+            <p class="description">
+                Discover tourist destinations accessible
+                by direct train from Bordeaux.
+            </p>
+
+            <div class="separator"></div>
+
+            <div class="field">
+                <label>Departure station</label>
+                <div class="station">Bordeaux Saint-Jean</div>
+            </div>
+
+            <div class="field">
+
+                <form method="GET">
+
+                    <label for="travel-date">
+                        Travel date
+                    </label>
+
+                    <input
+                        type="date"
+                        id="travel-date"
+                        name="date"
+                        class="date"
+                        value="{{ travel_date }}"
+                        min="{{ min_date }}"
+                        max="{{ max_date }}"
+                        onchange="if (this.value && this.checkValidity()) this.form.submit()"
+                        required
+                    >
+
+                </form>
+
+            </div>
+
+            <div class="separator"></div>
+
+            <div class="field">
+
+                <label for="duration">
+                    Maximum travel time
+                </label>
+
+                <div id="duration-value">2 h</div>
+
+                <input
+                    type="range"
+                    id="duration"
+                    min="0"
+                    max="{{ max_duration }}"
+                    step="5"
+                    value="120"
+                >
+
+                <div class="range-labels">
+                    <span>0 h</span>
+                    <span>3 h</span>
+                    <span>6 h</span>
+                </div>
+
+            </div>
+
+            <div class="counter">
+
+                <div id="count" aria-live="polite">0</div>
+
+                <span>Accessible tourist municipalities</span>
+
+            </div>
+
+            <div class="legend">
+
+                <h3>Travel duration</h3>
+
+                <div class="legend-item">
+                    <span class="dot green"></span>
+                    0 – 30 min
+                </div>
+
+                <div class="legend-item">
+                    <span class="dot lime"></span>
+                    30 – 60 min
+                </div>
+
+                <div class="legend-item">
+                    <span class="dot yellow"></span>
+                    1 – 2 h
+                </div>
+
+                <div class="legend-item">
+                    <span class="dot orange"></span>
+                    2 – 3 h
+                </div>
+
+                <div class="legend-item">
+                    <span class="dot red"></span>
+                    More than 3 h
+                </div>
+
+            </div>
+
+            <div class="sources">
+                Data: SNCF Open Data · DATAtourisme
+            </div>
+
+        </aside>
+
+        <section id="map" aria-label="Accessible destinations map">
+        </section>
+
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+    </script>
+
+    <script>
+        const destinations = {{ destinations | tojson }};
+        const origin = {{ origin | tojson }};
+    </script>
+
+    <script src="{{ url_for('static', filename='js/map.js') }}">
+    </script>
+
+</body>
+
+</html>
