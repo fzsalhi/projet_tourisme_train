@@ -30,7 +30,7 @@ Avec plus de 3 000 gares et un réseau ferroviaire dense, la SNCF souhaite rendr
 
 | Hypothèse | Formulation |
 |---|---|
-| **H1 – Accessibilité ferroviaire** | Identifier les destinations touristiques accessibles en train depuis une ville de départ choisie, selon la durée maximale de trajet souhaitée. |
+| **H1 – Accessibilité ferroviaire** | Le réseau ferroviaire permet d'accéder à un grand nombre de destinations touristiques en Nouvelle-Aquitaine depuis Bordeaux, même avec une durée de trajet limitée. |
 | **H2 – Fréquence ferroviaire** | Les destinations présentant une offre touristique importante bénéficient généralement d'une meilleure desserte ferroviaire. |
 | **H3 – Impact environnemental** | Le train permet de réduire les émissions de CO₂ par rapport à la voiture individuelle pour un même voyage. |
 | **H4 – Proximité touristique** | Les gares desservant des destinations touristiques disposent de points d'intérêt et d'activités touristiques accessibles à proximité, sans utiliser de voiture. |
